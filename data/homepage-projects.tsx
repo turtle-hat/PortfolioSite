@@ -52,6 +52,16 @@ import tangrams1 from "../img/projects/tangrams/1.jpeg";
 import tangrams2 from "../img/projects/tangrams/2.jpeg";
 import tangrams3 from "../img/projects/tangrams/3.jpeg";
 
+import levelDesignThumb from "../img/projects/level-design/thumb.jpeg";
+import levelDesign1_1 from "../img/projects/level-design/p01-1.jpeg";
+import levelDesign1_2 from "../img/projects/level-design/p01-2.jpeg";
+import levelDesign1_3 from "../img/projects/level-design/p01-3.jpeg";
+import levelDesign1_4 from "../img/projects/level-design/p01-4.jpeg";
+import levelDesign2_1 from "../img/projects/level-design/p02-1.jpeg";
+import levelDesign2_2 from "../img/projects/level-design/p02-2.jpeg";
+import levelDesign2_3 from "../img/projects/level-design/p02-3.jpeg";
+import levelDesign2_4 from "../img/projects/level-design/p02-4.jpeg";
+
 
 
 
@@ -234,6 +244,49 @@ export default [
                 image: roundAndRoundTrip2,
                 title: "Level 3"
             },
+        ]
+    },
+    {title: "Level Designs",
+        subtitle: "Game levels taken from design to prototype to finished product.",
+        thumbnail: levelDesignThumb,
+        tags: "design games",
+        content: <div>
+            <p>Levels I made in Battleblock Theater and Portal 2 for a level design class. Each level started life as a proposal consisting of a list of featured mechanics, desired player emotional arc, golden path, and paper-and-pencil prototype sketch. After each proposal was approved, I constructed the levels in-engine with level editing tools, iterating on the design to fix soft-locks and ensure the levels were engaging to interact with.</p>
+            <p><a href="https://www.youtube.com/watch?v=VMbAOy2Gyrg" target="_blank">Click here to watch a demonstration of the Portal 2 level.</a></p>
+        </div>,
+        imageList: [
+            {
+                image: levelDesign1_1,
+                title: "Battleblock Theater Beat Chart"
+            },
+            {
+                image: levelDesign1_2,
+                title: "Battleblock Theater Initial Design Sketch"
+            },
+            {
+                image: levelDesign1_3,
+                title: "Battleblock Theater Final Design Sketch"
+            },
+            {
+                image: levelDesign1_4,
+                title: "Battleblock Theater Final Level"
+            },
+            {
+                image: levelDesign2_1,
+                title: "Portal 2 Initial Design Sketch"
+            },
+            {
+                image: levelDesign2_2,
+                title: "Portal 2 Final Level (Starting Area)"
+            },
+            {
+                image: levelDesign2_3,
+                title: "Portal 2 Final Level (Using Main Mechanic)"
+            },
+            {
+                image: levelDesign2_4,
+                title: "Portal 2 Final Level (Main Area)"
+            }
         ]
     },
     {title: "Scratch Remix Tree Visualizer",

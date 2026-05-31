@@ -12,6 +12,7 @@ export default defineConfig({
         programming: resolve(__dirname, 'programming.html'),
         web: resolve(__dirname, 'web.html'),
         design: resolve(__dirname, 'design.html'),
+        games: resolve(__dirname, 'games.html'),
       }
     }
   },

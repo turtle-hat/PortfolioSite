@@ -12,7 +12,7 @@ createRoot(document.getElementById("root")!).render(
     <StrictMode>
         <Header
             title="Owen Gebhardt"
-            subtitle='Carefully architected and expressive experiences'
+            subtitle='Expressive, carefully-architected experiences, built in modern engines or from the ground up.'
             variant="games"
         />
         <Nav
