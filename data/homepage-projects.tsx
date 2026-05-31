@@ -57,9 +57,9 @@ import tangrams3 from "../img/projects/tangrams/3.jpeg";
 
 export default [
     {title: "RIT Campus Digital Twin",
-        subtitle: "Python - C# - JavaScript - AJAX - OpenAI API - ArcGIS Pro - ArcGIS Online",
+        subtitle: "C# - JavaScript - Python - Unity - AJAX - OpenAI API - ArcGIS Pro - ArcGIS Online",
         thumbnail: digitalTwinThumb,
-        tags: "programming web",
+        tags: "programming web games",
         content: <div>
             <p>Created a disaster resilience planning application in Unity that leverages geospatial and weather data to model how disruption of individual buildings in a physical network can affect the network as a whole. The application can also accept plain language prompts and convert them into concrete simulation parameters using the OpenAI API.</p>
             <p>In the picture above, temperature data is pulled directly from weather.gov, and determines the buildings' color. Shapefiles containing the buildings (and connections between them) are loaded from ArcGIS Online, and the connections are colored based on their distance to designated "source" nodes.</p>
@@ -92,7 +92,7 @@ export default [
         ]
     },
     {title: "This Site",
-        subtitle: "TypeScript - React - Node.js - Vite - HTML - CSS",
+        subtitle: "HTML - CSS - TypeScript - React - Node.js - Vite",
         thumbnail: portfolioSiteThumb,
         tags: "programming web design",
         content: <div>
@@ -119,9 +119,9 @@ export default [
         ]
     },
     {title: "Direct3D 11 Renderer",
-        subtitle: "C++ - Direct3D11 - HLSL",
+        subtitle: "C++ - Direct3D 11 - HLSL",
         thumbnail: direct3dThumb,
-        tags: "programming",
+        tags: "programming games",
         content: <div>
             <p>Rendering application to display 3D models, written during two classes over the course of two semesters. Features include:</p>
             <ul>
@@ -154,7 +154,7 @@ export default [
     {title: "Ten Grams of Tangrams",
         subtitle: "HTML - CSS - JavaScript - PixiJS",
         thumbnail: tangramsThumb,
-        tags: "programming web design",
+        tags: "programming web design games",
         content: <div>
             <p>For the final project in my Intro to Game Web Technology course during Fall 2022, I needed to design and program a video game to run in a web browser. As a kid, I used to play with a set of plastic puzzle pieces called tangrams, which includes a number of specific triangles and quadrilaterals. I brainstormed off from that idea and decided on a design for a puzzle game that tasks the player with fitting a set of angular pieces snugly into a board, much like a jigsaw puzzle.</p>
             <p>Each puzzle is created by procedurally dividing a full board into a random set of pieces, which are assigned a random color and scattered on the left to hide their original positions. Each piece is stored as a list of positions representing the filled triangles they’re made of, which is cross-referenced against a grid of occupied and unoccupied triangles in the board whenever one is placed.</p>
@@ -177,7 +177,7 @@ export default [
         ]
     },
     {title: "Electronica Hangman",
-        subtitle: "React - JavaScript - Figma - Node.js - Vite - HTML - CSS",
+        subtitle: "HTML - CSS - JavaScript - React - Node.js - Vite - Figma",
         thumbnail: hangmanThumb,
         tags: "web design",
         content: <div>
@@ -200,7 +200,7 @@ export default [
         ]
     },
     {title: "Audio Visualizer",
-        subtitle: "HTML - TypeScript - Node.js - Canvas API - Bulma - Webpack",
+        subtitle: "HTML - Bulma - TypeScript - Node.js - Canvas API - Webpack",
         thumbnail: audioVisualizerThumb,
         tags: "web design",
         content: <div>
@@ -221,7 +221,7 @@ export default [
     {title: "Round and Round Trip",
         subtitle: "C# - Unity - Aseprite",
         thumbnail: roundAndRoundTripThumb,
-        tags: "programming design",
+        tags: "programming design games",
         content: <div>
             <p>A graph theory-based game about finding the most fuel-efficient route around a series of maps. Programmed and shipped the game in 96 hours for the GMTK Game Jam 2025. Rapidly prototyped systems for player movement, map logic, and puzzle solution confirmation. Added developer tools to assist with level creation and mentored teammates on their usage. Collaborated with teammates to link UI to gameplay systems while solving merge conflicts. Illustrated 40+ location icons, 4 level maps, 2 ending screens, and a player sprite.</p>
         </div>,
@@ -259,7 +259,7 @@ export default [
     {title: "Arrow Ace",
         subtitle: "C# - Unity - GIMP",
         thumbnail: arrowAceThumb,
-        tags: "programming",
+        tags: "programming games",
         content: <div>
             <p>This is a project I made in my Interactive Media Development class, in which we learn how to use the video game engine Unity.</p>
             <p>In Arrow Ace, you play an ace pilot/archer who wields a versatile bow that can shoot many kinds of projectiles. If you get an enemy's projectile to hits the direct center of your plane, you capture it instead of taking damage from it. The next time you hit the fire button, you'll launch that stolen projectile instead of a normal arrow.</p>
@@ -291,7 +291,7 @@ export default [
     {title: "RIT Game Developers Club Posters",
         subtitle: "Graphic Design - Character Design - Krita",
         thumbnail: rgdcPostersThumb,
-        tags: "design",
+        tags: "design games",
         content: <div>
             <p>As Vice President of the RIT Game Developers Club, advertised club events by designing promotional posters with a consistent brand identity. Designed a mascot character, Jamster, to use in club promotional materials. Coordinated and organized weekend-long game jams each semester, including preparing slideshows and overseeing event operations.</p>
         </div>,
@@ -313,11 +313,12 @@ export default [
     {title: "Visual Novel Game Engine",
         subtitle: "Robust developer tools for scripting cinematic sequences in a 2D visual novel game.",
         thumbnail: avocadoAttorneyThumb,
-        tags: "programming design",
+        tags: "programming design games",
         content: <div>
             <p>A custom engine for a visual novel based on the Ace Attorney series, with a network of custom systems and tools for managing all aspects of gameplay and the user interface. I built and integrated many of these systems from the ground up, including:</p>
             <ul>
                 <li>Nonlinear scene flow authored with linear code.</li>
+                <li>Multiple gameplay states: cross-examination, multiple choice menus, evidence presentation, and area selection.</li>
                 <li>Input polling with keyboard and touchscreen support.</li>
                 <li>Text display with format markup (size, tracking, leading, color, etc.), soft wrapping, and inline commands for initiating cinematic events.</li>
                 <li>Vertically layered soundtrack coordination.</li>

@@ -16,14 +16,17 @@ html {
   --accent-programming:       #007c92;
   --accent-web:               #3a8505;
   --accent-design:            #996412;
+  --accent-games:             #900ea4;
   --accent-home-dark:         #040f81;
   --accent-programming-dark:  #005161;
   --accent-web-dark:          #296500;
   --accent-design-dark:       #6f4b10;
+  --accent-games-dark:        #6b0e84;
   --accent-home-light:        #8f98ff;
   --accent-programming-light: #82d6e6;
   --accent-web-light:         #a5dd7a;
   --accent-design-light:      #eebf73;
+  --accent-games-light:       #e597f1;
 
   --project-padding: 2.5rem;
   --project-gap: 1.25em;
@@ -62,6 +65,7 @@ footer             { background-image: linear-gradient(to bottom right, var(--ac
 footer.programming { background-image: linear-gradient(to bottom right, var(--accent-programming), var(--accent-programming-dark)); }
 footer.web         { background-image: linear-gradient(to bottom right, var(--accent-web), var(--accent-web-dark)); }
 footer.design      { background-image: linear-gradient(to bottom right, var(--accent-design), var(--accent-design-dark)); }
+footer.games       { background-image: linear-gradient(to bottom right, var(--accent-games), var(--accent-games-dark)); }
 
 main>p {
   width: 80%;
@@ -169,13 +173,23 @@ a.nav-design:focus {
   outline-color: var(--accent-design);
 }
 
+.nav-games { border-color: light-dark(var(--accent-games-dark), var(--accent-games-light)); }
+.nav-games p { color: light-dark(var(--accent-games-dark), var(--accent-games-light)); }
+div.nav-games,
+a.nav-games:hover,
+a.nav-games:focus {
+  background-color: var(--accent-games-dark);
+  border-color: var(--accent-games);
+  outline-color: var(--accent-games);
+}
+
 @media (max-width: 1080px) {
   .site-nav>a {
     padding: 0.5em 0.75em;
   }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 900px) {
   .site-nav {
     flex-direction: column;
     align-items: stretch;
@@ -208,6 +222,7 @@ a.nav-design:focus {
 .hero.programming { background-image: linear-gradient(to top right, var(--accent-programming), var(--accent-programming-dark)); }
 .hero.web         { background-image: linear-gradient(to top right, var(--accent-web), var(--accent-web-dark)); }
 .hero.design      { background-image: linear-gradient(to top right, var(--accent-design), var(--accent-design-dark)); }
+.hero.games       { background-image: linear-gradient(to top right, var(--accent-games), var(--accent-games-dark)); }
 
 .hero-text {
   margin: 0 calc(10% + var(--project-padding));
@@ -374,6 +389,7 @@ a.nav-design:focus {
 .gallery-item.programming:focus-within { outline-color: var(--accent-programming); }
 .gallery-item.web:focus-within { outline-color: var(--accent-web); }
 .gallery-item.design:focus-within { outline-color: var(--accent-design); }
+.gallery-item.games:focus-within { outline-color: var(--accent-games); }
 
 @media (max-width: 1080px) {
   .gallery {

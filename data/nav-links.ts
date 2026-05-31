@@ -2,25 +2,31 @@ export default [
     {
         name: "home",
         className: "nav-home",
-        link: "index.html",
+        link: "index",
         label: "Home"
     },
     {
         name: "programming",
         className: "nav-programming",
-        link: "programming.html",
+        link: "programming",
         label: "Programming"
     },
     {
         name: "web",
         className: "nav-web",
-        link: "web.html",
+        link: "web",
         label: "Web"
     },
     {
         name: "design",
         className: "nav-design",
-        link: "design.html",
+        link: "design",
         label: "Design"
+    },
+    {
+        name: "games",
+        className: "nav-games",
+        link: "games",
+        label: "Games"
     },
 ];
