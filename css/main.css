@@ -104,6 +104,12 @@ main>p {
   ;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .site-nav>* {
+    transition: none;
+  }
+}
+
 .site-nav p {
   margin: 0px;
   color: inherit;
